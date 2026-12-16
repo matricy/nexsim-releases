@@ -1,8 +1,8 @@
 # End-User License Agreement (EULA)
 
-**Last Updated:** December 15, 2026
+**Last Updated:** December 16, 2026
 
-This End-User License Agreement ("Agreement") is a legal agreement between you ("User", whether an individual or a legal entity) and **Nexsim** ("Licensor") governing your installation and use of the Nexsim VHDL JetBrains plugin, prebuilt `nex-lsp` language server binaries, prebuilt `nex` CLI binaries, and desktop application binaries distributed via [matricy/nexsim-releases](https://github.com/matricy/nexsim-releases) or official marketplaces (collectively, the "Software").
+This End-User License Agreement ("Agreement") is a legal agreement between you ("User", whether an individual or a legal entity) and **Nexsim** ("Licensor") governing your installation and use of the prebuilt `nex-lsp` language server binaries, prebuilt `nex` CLI binaries, and desktop application binaries distributed via [matricy/nexsim-releases](https://github.com/matricy/nexsim-releases) or official channels (collectively, the "Software").
 
 By downloading, installing, or using the Software, you agree to be bound by the terms of this Agreement. If you do not agree, do not install or use the Software.
 
@@ -19,7 +19,7 @@ Except as expressly permitted by applicable law or separate written agreement wi
 - Reverse engineer, decompile, or disassemble the Software;
 - Remove, alter, or obscure any copyright, trademark, or proprietary notices included with the Software.
 
-*(Note: Thin open-source editor integrations published in separate repositories — such as the VS Code, Zed, and Neovim wrappers — are governed by their own MIT licenses where explicitly stated in those repositories.)*
+*(Note: Thin open-source editor integrations published in separate repositories — including the VS Code, JetBrains, Zed, and Neovim wrappers — are governed by their own MIT licenses where explicitly stated in those repositories.)*
 
 ## 3. Ownership
 
